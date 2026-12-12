@@ -4,28 +4,41 @@
 *{box-sizing:border-box} :root{color-scheme:dark;--gold:#f5d28a;--ink:#f9f1df;--muted:#a9c4b9;--panel:#18382e;--line:#36564a;--red:#bd414c} body{margin:0;background:radial-gradient(ellipse at top,#254c39 0,#102a24 42%,#091c19 100%);color:var(--ink);font:16px/1.55 system-ui,sans-serif;min-height:100vh} main{max-width:780px;margin:auto;padding:28px 18px 48px;position:relative;z-index:1} header{text-align:center;padding:24px 0} .eyebrow{font-size:11px;letter-spacing:.24em;color:var(--gold);font-weight:800} h1,h2{font-family:Georgia,serif;line-height:1.12} h1{font-size:clamp(39px,8vw,66px);margin:14px 0} h2{font-size:29px;margin:0 0 12px} p{margin:8px 0;color:var(--muted)} .panel{background:linear-gradient(145deg,#1d4134,#132e27);border:1px solid var(--line);border-radius:24px;padding:clamp(18px,4vw,32px);margin:14px 0;box-shadow:0 18px 50px #0003} label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px} input,textarea{width:100%;background:#0c241e;border:1px solid #476257;color:var(--ink);border-radius:12px;padding:12px;font:inherit;outline-color:var(--gold)} textarea{resize:vertical;min-height:170px} .two{display:grid;grid-template-columns:1fr 1fr;gap:12px} button,a.btn{border:0;background:var(--gold);color:#152d23;font:700 15px system-ui,sans-serif;padding:13px 17px;border-radius:13px;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:5px;text-decoration:none;min-height:46px} button:hover,a.btn:hover{filter:brightness(1.1)} button.secondary,a.secondary{background:#25483c;color:var(--ink);border:1px solid #49675b} button:disabled{opacity:.55;cursor:not-allowed} .wide{width:100%;margin-top:16px} .small{font-size:12px;color:var(--muted)} .error{color:#ffc1b9;font-weight:600;white-space:pre-wrap} .row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap} .actions{display:flex;gap:8px;flex-wrap:wrap} .row strong{overflow-wrap:anywhere} .tag{display:inline-block;border:1px solid #698373;border-radius:30px;padding:5px 12px;color:var(--gold);font-size:13px} .center{text-align:center} .gift{font-size:100px;line-height:1.3;filter:drop-shadow(0 12px 14px #0005);animation:bob 2.5s ease-in-out infinite} @keyframes bob{50%{transform:translateY(-9px) rotate(-3deg)}} .recipient{font-family:Georgia,serif;color:var(--gold);font-size:clamp(38px,10vw,68px);overflow-wrap:anywhere;margin:14px 0} .snow{position:fixed;top:-12px;color:#fff8;font-size:10px;pointer-events:none;animation:fall linear infinite;z-index:0}@keyframes fall{to{transform:translate(35px,110vh)}} .confetti{position:fixed;top:-15px;width:9px;height:15px;z-index:5;pointer-events:none;animation:fall 2.6s linear forwards} [hidden]{display:none!important} footer{text-align:center;color:var(--muted);font-size:12px;margin-top:25px} @media(max-width:420px){.two{grid-template-columns:1fr}.row .actions{width:100%}.row .actions>*{flex:1}} @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
 </style></head><body><main>
 <header><div class="eyebrow">✦ &nbsp; A LITTLE CHRISTMAS MAGIC &nbsp; ✦</div><h1>The Christmas<br>Mystery</h1><p>Good friends. Thoughtful gifts. One delightful secret.</p></header>
-<section id="setup" class="panel"><span class="tag">ORGANIZER STUDIO</span><h2 style="margin-top:16px">Make the magic happen</h2><p>Create your gift exchange and send each guest their personal invitation on WhatsApp.</p>
+<section id="setup" class="panel"><span class="tag">ADMIN DASHBOARD</span><h2 style="margin-top:16px">Make the magic happen</h2><p>Create your gift exchange and send each guest their personal invitation on WhatsApp.</p>
 <label for="event">Event name</label><input id="event" maxlength="80" value="Secret Santa 2026">
 <div class="two"><div><label for="budget">Gift budget (₹)</label><input id="budget" type="number" min="1" max="1000000" value="1000"></div><div><label for="date">Gift exchange date</label><input id="date" type="date" value="2026-12-24"></div></div>
 <label for="names">Participants — one name per line <span id="count" class="small">(0)</span></label><textarea id="names" placeholder="Ananya&#10;Rahul&#10;Priya&#10;..." maxlength="12000"></textarea><p class="small">3–100 unique names. Add a surname or nickname if two people have the same name.</p>
 <label for="exclusions">Optional exclusions — one pair per line</label><textarea id="exclusions" style="min-height:80px" placeholder="Ananya | Rahul"></textarea><p class="small">Each pair is excluded in both directions. Use the exact participant names separated by |.</p>
+<label for="pairings">Set Santa → Child (optional)</label><textarea id="pairings" maxlength="16500" placeholder="Santa name | Child name"></textarea><p class="small">Use one pair per line. Pin any assignments you choose; the draw fills the rest. Everyone gives and receives once, and exclusions still apply.</p>
 <button id="draw" class="wide">🎁 Generate private invitations</button><p id="err" class="error" role="alert"></p>
 <div class="row"><span class="small">Already created an event? Restore your private backup.</span><button id="restore" class="secondary">Restore</button><input type="file" id="backupInput" accept=".json,application/json" hidden></div>
 <p class="small">No sign-up, tracking, database or uploaded guest list. The draw runs on this device. The organizer can inspect assignments; this is not an organizer-blind draw.</p></section>
-<section id="results" class="panel" hidden><span class="tag">DRAW COMPLETE</span><h2 id="resultTitle" style="margin-top:15px"></h2><p id="summary"></p><p>Send each invitation privately to the correct person. Do not post these links in the group.</p><div class="actions" style="margin:16px 0"><button id="save">⬇ Save private backup</button><button id="announce" class="secondary">Copy group announcement</button></div><p class="small" id="progress"></p><div id="links"></div><p class="small">Marking an invitation sent is your own checklist, not a delivery receipt. Save your backup before closing the page. Anyone holding a personal link can open it.</p><button id="reset" class="secondary wide">Create another event</button></section>
-<section id="invite" class="panel center" hidden><span class="tag">A SECRET JUST FOR YOU</span><h2 id="hello" style="margin-top:18px"></h2><p id="eventTitle"></p><div id="gift" class="gift" aria-hidden="true">🎁</div><p id="inviteMeta"></p><p id="countdown"></p><div id="revealBox" hidden><p>Your gift recipient is...</p><div id="recipient" class="recipient"></div><p>Choose something thoughtful, wrap it with love, and keep their name a secret. 🤫</p></div><button id="reveal" class="wide">Open my gift box ✨</button><p class="small">This personal invitation can be opened again. Please don't forward it.</p></section>
+<section id="results" class="panel" hidden><span class="tag">DRAW COMPLETE</span><h2 id="resultTitle" style="margin-top:15px"></h2><p id="summary"></p><p>Send each invitation privately to the correct person. Do not post these links in the group.</p><div class="actions" style="margin:16px 0"><button id="save">⬇ Save private backup</button><button id="announce" class="secondary">Copy group announcement</button></div><details open><summary><strong>Tasks and wishlist collection</strong></summary>
+<label for="task1">Task 1 · Required</label><textarea id="task1" maxlength="250" placeholder="Enter the task everyone must complete"></textarea>
+<div class="two"><div><label for="task2">Task 2 · Optional</label><textarea id="task2" maxlength="250"></textarea></div><div><label for="task3">Task 3 · Optional</label><textarea id="task3" maxlength="250"></textarea></div></div>
+<label for="organizerPhone">Your WhatsApp number for wishlist replies (optional)</label><input id="organizerPhone" type="tel" inputmode="tel" maxlength="25" autocomplete="off" placeholder="Country code and number">
+<p class="small">Include a number only if you’re happy to share it with participants. If you leave it blank, guests can copy their wishlist and send it to you themselves.</p>
+<button id="applyExtras" class="secondary">Save task instructions</button><p id="adminStatus" class="small" role="status"></p>
+<p class="small">Save changes before opening WhatsApp. The links are snapshots: resend after updates. Save a private backup to retain the event after closing.</p>
+</details><p class="small" id="progress"></p><div id="links"></div><p class="small">Marking an invitation sent is your own checklist, not a delivery receipt. Save your backup before closing the page. Anyone holding a personal link can open it.</p><button id="reset" class="secondary wide">Create another event</button></section>
+<section id="invite" class="panel center" hidden><span class="tag">A SECRET JUST FOR YOU</span><h2 id="hello" style="margin-top:18px"></h2><p id="eventTitle"></p><div id="gift" class="gift" aria-hidden="true">🎁</div><p id="inviteMeta"></p><p id="countdown"></p><div id="revealBox" hidden><p>Your gift recipient is...</p><div id="recipient" class="recipient"></div><p>Choose something thoughtful, wrap it with love, and keep their name a secret. 🤫</p></div><button id="reveal" class="wide">Open my gift box ✨</button><section id="giftWishlist" hidden><h3>Gift wishlist</h3><p id="giftWishlistText" style="white-space:pre-wrap"></p></section><p class="small">This personal invitation can be opened again. Please don't forward it.</p></section>
+<section id="tasksView" class="panel" hidden><span class="tag">YOUR SECRET SANTA TASKS</span><h2 id="taskHello"></h2><p id="taskEvent"></p><div id="taskList"></div><button id="taskDone" class="secondary">Finish tasks</button><p id="taskProgress" class="small" role="status"></p>
+<h3>Your gift wishlist</h3><label for="wishReply">What would you like to receive?</label><textarea id="wishReply" maxlength="350" placeholder="A few gift ideas within the event budget"></textarea><div class="actions"><a class="btn" id="replyWish" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp with wishlist</a><button id="copyWish" class="secondary">Copy wishlist message</button></div><p id="wishStatus" class="small" role="status">Send your wishlist privately to the organizer. It does not save to a shared database.</p>
+<p class="small">This link does not reveal who your Santa is. Your task status is stored only in this browser.</p></section>
 <footer>Made for friends &amp; family · No accounts · No paid services</footer></main>
 <script>
 "use strict";
 const $=id=>document.getElementById(id), txt=(id,value)=>$(id).textContent=value;
 const base=location.href.split(/[?#]/)[0];
 let state=null;
-function allocate(names,blocked,rand){
+function allocate(names,blocked,rand,pinned=new Map()){
  const n=names.length, order=Array.from({length:n},(_,i)=>i), match=Array(n).fill(-1);
  function shuffle(a){for(let i=a.length-1;i>0;i--){let j=rand(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
- const choices=order.map(i=>shuffle(order.filter(j=>i!==j&&!blocked.has(i+":"+j))));
+ const taken=new Set();
+ for(const [i,j] of pinned){if(!order.includes(i)||!order.includes(j)||i===j||taken.has(j)||blocked.has(i+":"+j))throw Error("A manual pair is invalid or conflicts with an exclusion.");taken.add(j);match[j]=i}
+ const choices=order.map(i=>shuffle(order.filter(j=>i!==j&&!taken.has(j)&&!blocked.has(i+":"+j))));
  function visit(i,seen){for(const j of choices[i]){if(seen.has(j))continue;seen.add(j);if(match[j]===-1||visit(match[j],seen)){match[j]=i;return true}}return false}
- for(const i of shuffle(order.slice()))if(!visit(i,new Set()))throw Error("No valid draw exists. Remove some exclusions and try again.");
+ for(const i of shuffle(order.slice()))if(!pinned.has(i)&&!visit(i,new Set()))throw Error("No valid draw exists. Change a manual pair or exclusion and try again.");
  const result=Array(n);match.forEach((i,j)=>result[i]=j);return result;
 }
 function secureRand(n){if(!globalThis.crypto?.getRandomValues)throw Error("Secure randomness is unavailable. Open the site in a modern browser.");const x=new Uint32Array(1),limit=4294967296-(4294967296%n);do{crypto.getRandomValues(x)}while(x[0]>=limit);return x[0]%n}
@@ -35,22 +48,97 @@ const lines=s=>s.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
 const key=s=>s.trim().toLowerCase();
 const dateLabel=d=>new Date(d+"T00:00:00").toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"});
 const money=n=>Number(n).toLocaleString("en-IN");
-const linkFor=i=>base+"#gift="+encode({v:1,event:state.event,date:state.date,budget:state.budget,giver:state.names[i],recipient:state.names[state.draw[i]]});
+function parsePins(raw,names){
+ const ids=new Map(names.map((x,i)=>[key(x),i])), pins=new Map(), occupied=new Set();
+ for(const row of lines(raw)){
+  const pair=row.split("|").map(key); if(pair.length!==2||!ids.has(pair[0])||!ids.has(pair[1]))throw Error("Use existing participant names in each Santa | Child pair.");
+  const [i,j]=pair.map(x=>ids.get(x)); if(i===j||pins.has(i)||occupied.has(j))throw Error("A manual pair repeats a Santa or child, or assigns someone to themselves.");
+  pins.set(i,j);occupied.add(j);
+ }
+ return pins;
+}
+const normalPhone=s=>s.trim().replace(/[+\s()-]/g,"");
+const phoneOK=s=>!s||/^[1-9]\d{6,14}$/.test(s);
+const validTasks=t=>Array.isArray(t)&&t.length===3&&t.every(x=>typeof x==="string"&&x.length<=250);
+const textLimit=(s,k)=>typeof s==="string"?s.trim().slice(0,k):"";
+const waLink=(phone,message)=>"https://wa.me/"+phone+"?text="+encodeURIComponent(message);
+function upgrade(s){
+ s.tasks=validTasks(s.tasks)?s.tasks.map(x=>x.trim()):["","",""];
+ s.wish=s.names.map((_,i)=>textLimit(Array.isArray(s.wish)?s.wish[i]:"",350));
+ s.phone=typeof s.phone==="string"&&phoneOK(s.phone)?s.phone:"";
+ return s;
+}
+const linkFor=i=>base+"#gift="+encode({v:2,event:state.event,date:state.date,budget:state.budget,giver:state.names[i],recipient:state.names[state.draw[i]],wish:state.wish[state.draw[i]]});
+const taskLink=i=>base+"#tasks="+encode({v:1,event:state.event,name:state.names[i],tasks:state.tasks,phone:state.phone,budget:state.budget,date:state.date});
 function validDate(s){return /^\d{4}-\d{2}-\d{2}$/.test(s)&&!Number.isNaN(Date.parse(s))}
 function validate(s){return s&&typeof s.event==="string"&&s.event.length>0&&s.event.length<=80&&validDate(s.date)&&Number.isInteger(s.budget)&&s.budget>=1&&s.budget<=1000000&&Array.isArray(s.names)&&s.names.length>=3&&s.names.length<=100&&s.names.every(x=>typeof x==="string"&&x.trim()&&x.length<=80)&&new Set(s.names.map(key)).size===s.names.length&&Array.isArray(s.draw)&&s.draw.length===s.names.length&&new Set(s.draw).size===s.names.length&&s.draw.every((j,i)=>Number.isInteger(j)&&j>=0&&j<s.names.length&&j!==i)}
 async function copy(s){try{await navigator.clipboard.writeText(s);return true}catch(e){window.prompt("Copy this text:",s);return false}}
 function button(label,fn){let b=document.createElement("button");b.textContent=label;b.className="secondary";b.onclick=fn;return b}
 function progress(){txt("progress",state.sent.filter(Boolean).length+" / "+state.names.length+" invitations marked sent")}
-function render(){ $("setup").hidden=true;$("results").hidden=false;txt("resultTitle",state.event);txt("summary",state.names.length+" participants · ₹"+money(state.budget)+" · "+dateLabel(state.date));let list=$("links");list.replaceChildren();state.names.forEach((name,i)=>{let row=document.createElement("div");row.className="row";let label=document.createElement("strong");label.textContent=name;row.append(label);let a=document.createElement("div");a.className="actions";let wa=document.createElement("a");wa.className="btn";wa.textContent="WhatsApp";wa.target="_blank";wa.rel="noopener noreferrer";wa.href="https://wa.me/?text="+encodeURIComponent("🎅 Hi "+name+"! Your private Secret Santa invitation for "+state.event+" is ready. Open your gift box: "+linkFor(i)+"\nKeep your assigned name secret!");a.append(wa,button("Copy link",async()=>{await copy(linkFor(i))}));let done=button(state.sent[i]?"✓ Sent":"Mark sent",()=>{state.sent[i]=!state.sent[i];done.textContent=state.sent[i]?"✓ Sent":"Mark sent";progress()});a.append(done);row.append(a);list.append(row)});progress();window.scrollTo(0,0)}
+function fillExtras(){state.tasks.forEach((v,i)=>$("task"+(i+1)).value=v);$("organizerPhone").value=state.phone;txt("adminStatus","")}
+function refreshLinks(){
+ state.names.forEach((name,i)=>{
+  const group=$("links").children[i];
+  group.querySelector(".giftWa").href=waLink("","🎅 Hi "+name+"! Open your Secret Santa gift box: "+linkFor(i)+"\nKeep your assigned name secret!");
+  const task=group.querySelector(".taskWa");
+  if(!state.tasks[0]){task.hidden=true;task.removeAttribute("href");return}
+  task.hidden=false;
+  const intro="Hi "+name+"! Here are your "+state.event+" tasks. Task 1 is required; Tasks 2 and 3 are optional if listed.\n\nOpen your task card and send your wishlist: ";
+  task.href=waLink("",intro+taskLink(i));
+ });
+}
+$("applyExtras").onclick=()=>{
+ const tasks=[1,2,3].map(i=>$("task"+i).value.trim()), phone=normalPhone($("organizerPhone").value);
+ if(!tasks[0]){txt("adminStatus","Enter Task 1 before sharing tasks.");return}
+ if(!validTasks(tasks)||!phoneOK(phone)){txt("adminStatus","Check task length and enter the full WhatsApp number with country code.");return}
+ state.tasks=tasks;state.phone=phone;refreshLinks();txt("adminStatus","Task instructions saved. The WhatsApp drafts are ready.");
+};
+function render(){ fillExtras();$("setup").hidden=true;$("results").hidden=false;txt("resultTitle",state.event);txt("summary",state.names.length+" participants · ₹"+money(state.budget)+" · "+dateLabel(state.date));let list=$("links");list.replaceChildren();state.names.forEach((name,i)=>{let row=document.createElement("div");row.className="row";let label=document.createElement("strong");label.textContent=name+" → "+state.names[state.draw[i]];row.append(label);let a=document.createElement("div");a.className="actions";let wa=document.createElement("a");wa.className="btn giftWa";wa.textContent="WhatsApp gift link";wa.target="_blank";wa.rel="noopener noreferrer";const task=document.createElement("a");task.className="btn taskWa";task.textContent="WhatsApp tasks to "+name;task.target="_blank";task.rel="noopener noreferrer";a.append(wa,button("Copy gift link",async()=>{await copy(linkFor(i))}),task);let done=button(state.sent[i]?"✓ Sent":"Mark sent",()=>{state.sent[i]=!state.sent[i];done.textContent=state.sent[i]?"✓ Sent":"Mark sent";progress()});a.append(done);row.append(a);
+ let labelWish=document.createElement("label"), wish=document.createElement("textarea"); wish.id="admin-wish-"+i;labelWish.htmlFor=wish.id;labelWish.textContent="Wishlist for "+name;wish.maxLength=350;wish.value=state.wish[i];wish.style.minHeight="64px";
+ wish.oninput=()=>{state.wish[i]=wish.value.trim();refreshLinks()};
+ let notes=document.createElement("div");notes.style.flexBasis="100%";notes.append(labelWish,wish);row.style.flexWrap="wrap";row.append(notes);list.append(row)});refreshLinks();progress();window.scrollTo(0,0)}
 $("names").addEventListener("input",()=>txt("count","("+lines($("names").value).length+")"));
-$("draw").onclick=()=>{try{if(state)throw Error("An event already exists.");let names=lines($("names").value),event=$("event").value.trim(),budget=Number($("budget").value),date=$("date").value;if(names.length<3||names.length>100||names.some(n=>n.length>80)||new Set(names.map(key)).size!==names.length)throw Error("Enter 3–100 unique participant names, each at most 80 characters.");if(!event||event.length>80||!validDate(date)||!Number.isInteger(budget)||budget<1||budget>1000000)throw Error("Enter a valid event name, date and whole-rupee budget.");let map=new Map(names.map((n,i)=>[key(n),i])),blocked=new Set();for(let line of lines($("exclusions").value)){let pair=line.split("|").map(key);if(pair.length!==2||!map.has(pair[0])||!map.has(pair[1])||pair[0]===pair[1])throw Error("Invalid exclusion: "+line);let a=map.get(pair[0]),b=map.get(pair[1]);blocked.add(a+":"+b);blocked.add(b+":"+a)}let draw=allocate(names,blocked,secureRand);state={v:1,event,date,budget,names,draw,sent:names.map(()=>false)};txt("err","");render()}catch(e){txt("err",e.message)}};
+$("draw").onclick=()=>{try{if(state)throw Error("An event already exists.");let names=lines($("names").value),event=$("event").value.trim(),budget=Number($("budget").value),date=$("date").value;if(names.length<3||names.length>100||names.some(n=>n.length>80)||new Set(names.map(key)).size!==names.length)throw Error("Enter 3–100 unique participant names, each at most 80 characters.");if(!event||event.length>80||!validDate(date)||!Number.isInteger(budget)||budget<1||budget>1000000)throw Error("Enter a valid event name, date and whole-rupee budget.");let map=new Map(names.map((n,i)=>[key(n),i])),blocked=new Set();for(let line of lines($("exclusions").value)){let pair=line.split("|").map(key);if(pair.length!==2||!map.has(pair[0])||!map.has(pair[1])||pair[0]===pair[1])throw Error("Invalid exclusion: "+line);let a=map.get(pair[0]),b=map.get(pair[1]);blocked.add(a+":"+b);blocked.add(b+":"+a)}let draw=allocate(names,blocked,secureRand,parsePins($("pairings").value,names));state=upgrade({v:2,event,date,budget,names,draw,sent:names.map(()=>false)});txt("err","");render()}catch(e){txt("err",e.message)}};
 $("save").onclick=()=>{let a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:"application/json"}));a.download="secret-santa-private-backup.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 $("restore").onclick=()=>$("backupInput").click();
-$("backupInput").onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>200000)throw Error("Backup is too large.");let s=JSON.parse(await f.text());if(!validate(s))throw Error("Invalid Secret Santa backup.");s.sent=s.names.map((_,i)=>Boolean(s.sent?.[i]));state=s;render()}catch(err){txt("err",err.message)}finally{e.target.value=""}};
+$("backupInput").onchange=async e=>{try{let f=e.target.files[0];if(!f)return;if(f.size>400000)throw Error("Backup is too large.");let s=JSON.parse(await f.text());if(!validate(s))throw Error("Invalid Secret Santa backup.");s.sent=s.names.map((_,i)=>Boolean(s.sent?.[i]));state=upgrade(s);render()}catch(err){txt("err",err.message)}finally{e.target.value=""}};
 $("announce").onclick=()=>copy("🎄 "+state.event+" 🎄\nGift budget: ₹"+money(state.budget)+"\nGift exchange: "+dateLabel(state.date)+"\nYour private invitation will arrive individually. Please keep your recipient a secret!");
-$("reset").onclick=()=>{if(confirm("Start a new draw? Save your private backup first. Previously shared links will still work.")){state=null;$("results").hidden=true;$("setup").hidden=false;$("names").value="";$("exclusions").value="";txt("count","(0)")}};
+$("reset").onclick=()=>{if(confirm("Start a new draw? Save your private backup first. Previously shared links will still work.")){state=null;$("results").hidden=true;$("setup").hidden=false;$("names").value="";$("exclusions").value="";$("pairings").value="";txt("count","(0)")}};
 function confetti(){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;for(let i=0;i<45;i++){let x=document.createElement("i");x.className="confetti";x.style.left=Math.random()*100+"vw";x.style.background=["#f5d28a","#d24c53","#84bd9c","#fff"][i%4];x.style.animationDelay=Math.random()*.6+"s";document.body.append(x);setTimeout(()=>x.remove(),3500)}}
-function openInvite(){if(!location.hash.startsWith("#gift="))return;$("setup").hidden=true;$("results").hidden=true;$("invite").hidden=false;try{let d=decode(location.hash.slice(6));if(d.v!==1||typeof d.giver!=="string"||typeof d.recipient!=="string"||typeof d.event!=="string"||!d.giver||!d.recipient||d.giver===d.recipient||!validDate(d.date)||!Number.isInteger(d.budget)||d.budget<1||d.budget>1000000)throw Error();txt("hello","Hello, "+d.giver+"!");txt("eventTitle",d.event);txt("inviteMeta","Gift budget ₹"+money(d.budget)+" · "+dateLabel(d.date));let days=Math.ceil((new Date(d.date+"T00:00:00")-new Date())/86400000);txt("countdown",days>0?days+" days until the gift exchange":days===0?"It's gift exchange day!":"Gift exchange date has passed.");$("reveal").onclick=()=>{let shown=!$("revealBox").hidden;$("revealBox").hidden=shown;txt("recipient",shown?"":d.recipient);txt("reveal",shown?"Open my gift box ✨":"Hide my secret");if(!shown)confetti()}}catch(e){txt("hello","This invitation is not valid");txt("eventTitle","Ask your organizer for your original link.");$("gift").hidden=true;$("reveal").hidden=true}}
-if(location.hash.startsWith("#gift="))openInvite();
+function openInvite(){if(!location.hash.startsWith("#gift="))return;$("setup").hidden=true;$("results").hidden=true;$("invite").hidden=false;try{let d=decode(location.hash.slice(6));if(![1,2].includes(d.v)||typeof d.giver!=="string"||typeof d.recipient!=="string"||typeof d.event!=="string"||!d.giver||!d.recipient||d.giver===d.recipient||!validDate(d.date)||!Number.isInteger(d.budget)||d.budget<1||d.budget>1000000)throw Error();txt("hello","Hello, "+d.giver+"!");txt("eventTitle",d.event);txt("inviteMeta","Gift budget ₹"+money(d.budget)+" · "+dateLabel(d.date));let days=Math.ceil((new Date(d.date+"T00:00:00")-new Date())/86400000);txt("countdown",days>0?days+" days until the gift exchange":days===0?"It's gift exchange day!":"Gift exchange date has passed.");$("reveal").onclick=()=>{let shown=!$("revealBox").hidden;$("revealBox").hidden=shown;txt("recipient",shown?"":d.recipient);txt("reveal",shown?"Open my gift box ✨":"Hide my secret");$("giftWishlist").hidden=shown||!textLimit(d.wish,350);txt("giftWishlistText",shown?"":textLimit(d.wish,350));if(!shown)confetti()}}catch(e){txt("hello","This invitation is not valid");txt("eventTitle","Ask your organizer for your original link.");$("gift").hidden=true;$("reveal").hidden=true}}
+function openTasks(){
+ $("setup").hidden=true;$("results").hidden=true;$("tasksView").hidden=false;
+ try{
+  if(location.hash.length>12000)throw Error();
+  const d=decode(location.hash.slice(7));
+  if(d.v!==1||!textLimit(d.name,80)||!textLimit(d.event,80)||!validTasks(d.tasks)||!d.tasks[0].trim()||typeof d.phone!=="string"||!phoneOK(d.phone)||!Number.isInteger(d.budget)||d.budget<1||d.budget>1000000||!validDate(d.date))throw Error();
+  txt("taskHello","Hi, "+d.name+"!");txt("taskEvent",d.event+" · Gift budget ₹"+money(d.budget)+" · "+dateLabel(d.date));
+  const storageKey="ss-task:"+location.hash.slice(7);let checked=[];
+  try{const saved=JSON.parse(localStorage.getItem(storageKey)||"[]");if(Array.isArray(saved))checked=saved}catch{}
+  const boxes=[];
+  d.tasks.forEach((task,i)=>{
+   if(!task.trim())return;
+   const row=document.createElement("div"), label=document.createElement("label"), box=document.createElement("input");
+   row.className="row";box.type="checkbox";box.style.width="auto";box.id="task-check-"+i;box.checked=checked[i]===true;boxes[i]=box;
+   label.htmlFor=box.id;label.textContent="Task "+(i+1)+(i===0?" · Required: ":" · Optional: ")+task;
+   row.append(box,label);$("taskList").append(row);box.onchange=()=>{
+    try{localStorage.setItem(storageKey,JSON.stringify(boxes.map(b=>b.checked)))}catch{}
+    txt("taskProgress",boxes[0].checked?"Task 1 marked complete on this device.":"Task 1 is required.");
+   };
+  });
+  if(boxes[0].checked)txt("taskProgress","Task 1 marked complete on this device.");
+  $("taskDone").onclick=()=>{if(!boxes[0].checked){txt("taskProgress","Complete Task 1 before finishing. Tasks 2 and 3 are optional.");boxes[0].focus()}else txt("taskProgress","Task 1 marked complete on this device.")};
+  const message=()=>d.event+" — Gift wishlist for "+d.name+":\n"+$("wishReply").value.trim();
+  $("wishReply").oninput=()=>{const active=d.phone&&$("wishReply").value.trim();$("replyWish").hidden=!active;if(active)$("replyWish").href=waLink(d.phone,message());else $("replyWish").removeAttribute("href")};
+  $("copyWish").onclick=async()=>{if(!$("wishReply").value.trim()){txt("wishStatus","Add at least one gift idea first.");return}if(await copy(message()))txt("wishStatus","Wishlist message copied. Send it privately to your organizer.")};
+ }catch{
+  txt("taskHello","This task link is not valid");
+  txt("taskEvent","Ask your organizer to resend your task link.");
+  ["taskDone","taskProgress","wishReply","copyWish","wishStatus"].forEach(id=>$(id).hidden=true);
+  $("tasksView").querySelector("h3").hidden=true;$("tasksView").querySelector('label[for="wishReply"]').hidden=true;
+ }
+}
+if(location.hash.startsWith("#gift="))openInvite();else if(location.hash.startsWith("#tasks="))openTasks();
+window.addEventListener("hashchange",()=>location.reload());
 if(!matchMedia("(prefers-reduced-motion: reduce)").matches)for(let i=0;i<25;i++){let s=document.createElement("span");s.className="snow";s.textContent="❄";s.style.left=Math.random()*100+"vw";s.style.animationDuration=(8+Math.random()*10)+"s";s.style.animationDelay=(-Math.random()*15)+"s";document.body.append(s)}
 </script></body></html>
