@@ -1,453 +1,5 @@
 [
   {
-    "title": "Navy, Coast Guard hold 14th COMNAVGUARD meet in Visakhapatnam",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/cities/Visakhapatnam/navy-coast-guard-hold-14th-comnavguard-meet-in-visakhapatnam/article71849262.ece",
-    "rejected_at": "2026-12-23T15:29:19.064544+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Padmaja’s Congress homecoming: welcome banners spring up in Thrissur",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/national/kerala/padmajas-congress-homecoming-welcome-banners-spring-up-in-thrissur/article71849435.ece",
-    "rejected_at": "2026-12-23T15:29:19.105927+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Nine labourers die of suffocation after allegedly inhaling toxic gas from generator in Odisha",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece",
-    "rejected_at": "2026-12-23T15:29:19.145379+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Robocraze to open first rural robotics, IoT lab in Karnataka’s Sathanur",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/national/karnataka/robocraze-to-open-first-rural-robotics-iot-lab-in-karnatakas-sathanur/article71849026.ece",
-    "rejected_at": "2026-12-23T15:29:19.189256+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "GST process reforms to lower compliance costs, cut litigation, says Sitharaman",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/india/gst-process-reforms-to-lower-compliance-costs-cut-litigation-says-sitharaman-11798035996378.html",
-    "rejected_at": "2026-12-23T15:29:19.232465+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Income Tax Dept urges taxpayers to disclose foreign assets by 31 December: Here's what FAST-DS 2026 scheme offers",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/india/income-tax-dept-urges-taxpayers-to-disclose-foreign-assets-by-31-december-heres-what-the-fast-ds-2026-scheme-offers-11798035377558.html",
-    "rejected_at": "2026-12-23T15:29:19.280824+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "India looks beyond four nuclear submarines, plans advanced S5-class fleet amid rising China naval challenge",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/india/india-looks-beyond-four-nuclear-submarines-plans-advanced-s5-class-fleet-amid-rising-china-naval-challenge-11798030308836.html",
-    "rejected_at": "2026-12-23T15:29:19.324829+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Income Tax probe into HIAL: Why has Ladakh Police alleged Sonam Wangchuk diverted  ₹31.73 crore? Know the case",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/india/income-tax-probe-into-hial-why-has-ladakh-police-alleged-sonam-wangchuk-diverted-rs-31-73-crore-know-the-case-11798029226591.html",
-    "rejected_at": "2026-12-23T15:29:19.373014+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "CM Vijay's mall project row: Why Madras HC refused Tamil Nadu Housing Board's plea to stay judge's remarks",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/india/cm-vijays-mall-project-row-why-madras-hc-refused-tamil-nadu-housing-boards-plea-to-stay-judges-remarks-11798027661725.html",
-    "rejected_at": "2026-12-23T15:29:19.416266+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Dense fog to persist across north India till month-end; IMD warns of severe cold day conditions",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/dense-fog-to-persist-across-north-india-imd-warning-severe-cold-day-conditions-11798019674145.html",
-    "rejected_at": "2026-12-23T15:29:19.459216+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Delhi court declares Anil Ambani Group ex-MD Sateesh Seth's arrest illegal, flags ED's failure to inform family",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/india/delhi-court-declares-anil-ambani-group-ex-md-sateesh-seths-arrest-illegal-flags-eds-failure-to-inform-family-11798025077798.html",
-    "rejected_at": "2026-12-23T15:29:19.504615+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "End taxi monopoly, fix poor infrastructure: Harsh Goenka’s five-point plan to revive Goa tourism",
-    "source": "Mint",
-    "category": "india_business",
-    "link": "https://www.livemint.com/news/india/end-taxi-monopoly-fix-poor-infrastructure-harsh-goenka-s-five-point-plan-to-revive-goa-tourism-11798023495131.html",
-    "rejected_at": "2026-12-23T15:29:19.550201+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Union seeks fare regulation for app-based transport in Telangana",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/union-seeks-fare-regulation-for-app-based-transport-in-telangana/article71849260.ece",
-    "rejected_at": "2026-12-23T15:29:19.592660+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Harish demands ₹10,000 per acre as compensation for drought-hit farmers",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/harish-demands-10000-per-acre-as-compensation-for-drought-hit-farmers/article71849000.ece",
-    "rejected_at": "2026-12-23T15:29:19.637544+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Telangana ranks fourth in use of AI tool to document gram panchayat meetings",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-ranks-fourth-in-use-of-ai-tool-to-document-gram-panchayat-meetings/article71848490.ece",
-    "rejected_at": "2026-12-23T15:29:19.694338+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Arrangements reviewed for Chief Minister Revantn Reddy’s visit to Kondagattu on December 26",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/arrangements-reviewed-for-chief-minister-revantn-reddys-visit-to-kondagattu-on-december-26/article71848352.ece",
-    "rejected_at": "2026-12-23T15:29:19.747578+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Telangana women legislators seek President’s intervention in oocyte racket",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-women-legislators-seek-presidents-intervention-in-oocyte-racket/article71848933.ece",
-    "rejected_at": "2026-12-23T15:29:19.789204+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Waqf land acquisition, spending on welfare keep dept busy",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/waqf-land-acquisition-spending-on-welfare-keep-dept-busy/article71827659.ece",
-    "rejected_at": "2026-12-23T15:29:19.830536+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Telangana seeks ₹30,000 crore Central aid to mitigate Super El Niño impact",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-seeks-30000-crore-central-aid-to-mitigate-super-el-nino-impact/article71848849.ece",
-    "rejected_at": "2026-12-23T15:29:19.878613+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Online betting debts linked to youth’s death",
-    "source": "The Hindu Hyderabad",
-    "category": "hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/online-betting-debts-linked-to-youths-death/article71848439.ece",
-    "rejected_at": "2026-12-23T15:29:19.925185+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Officials told to expedite Singur works",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/sangareddy-addl-collector-inspects-singur-project-repair-canal-works",
-    "rejected_at": "2026-12-23T15:29:19.986559+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Bejjanki couple deaths: Son alleges loan harassment",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/son-alleges-loan-harassment-after-deaths",
-    "rejected_at": "2026-12-23T15:29:20.028783+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Motorcyclist falls to death after monkey attack in Medak",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/motorcyclist-falls-to-death-after-monkey-attack-in-medak",
-    "rejected_at": "2026-12-23T15:29:20.074536+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Day after Leopard attack, Yusufpet villagers remain fearful",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/day-after-leopard-attack-yusufpet-villagers-remain-fearful",
-    "rejected_at": "2026-12-23T15:29:20.123720+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Sreeshankar Murali gets Rs. 42 lakh TOPS support for surgery, rehabilitation",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/sreeshankar-murali-gets-rs-42-lakh-tops-support-for-surgery-rehabilitation",
-    "rejected_at": "2026-12-23T15:29:20.168558+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "B Sai Nikitha to lead Osmania University women’s cricket team in South Zone tournament",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/b-sai-nikitha-to-lead-osmania-university-womens-cricket-team-in-south-zone-tournament",
-    "rejected_at": "2026-12-23T15:29:20.214810+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Bhupalpally’s adivasi youth missing for one week found dead at Patancheru in Hyderabad",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/bhupalpally-s-adivasi-youth-missing-for-a-week-found-dead-at-patancheru-in-hyderabad",
-    "rejected_at": "2026-12-23T15:29:20.260327+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "22-A controversy: MLAs seek relief for affected landowners",
-    "source": "Telangana Today",
-    "category": "hyderabad",
-    "link": "https://telanganatoday.com/22-a-controversy-mlas-seek-relief-for-affected-landowners",
-    "rejected_at": "2026-12-23T15:29:20.309892+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "From pet sherwanis to premium cat food: India's pet shopping trends in 2026",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/from-pet-sherwanis-to-premium-cat-food-indias-pet-shopping-trends-in-2026",
-    "rejected_at": "2026-12-23T15:29:20.356884+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Bengaluru Tech Summit 2026: Karnataka outlines its next phase of technology-led growth",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/bengaluru-tech-summit-2026-karnataka-next-phase-of-technology",
-    "rejected_at": "2026-12-23T15:29:20.400967+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Fewer focused bets, bigger cheques: How India's angel investing changed in 2026",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/indias-angel-investing-changed-2026",
-    "rejected_at": "2026-12-23T15:29:20.445870+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "How Cashfree and Littl are bringing agentic payments to Indian households",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households",
-    "rejected_at": "2026-12-23T15:29:20.492373+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "AI-powered lending: Improving credit decisions through machine learning",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning",
-    "rejected_at": "2026-12-23T15:29:20.656597+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "From agent demos to production: Building with AWS Stands and AgentCore",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/agent-demos-building-aws-stands-and-agentcore",
-    "rejected_at": "2026-12-23T15:29:20.706513+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "She challenged inaccessible trains. Now she's challenging perceptions",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/she-challenged-inaccessible-trains-now-shes-challenging-perceptions",
-    "rejected_at": "2026-12-23T15:29:20.750771+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Evenflow Brands targets 125% growth, plans IPO by 2029",
-    "source": "YourStory",
-    "category": "india_tech",
-    "link": "https://yourstory.com/2026/12/evenflow-brands-targets-125-growth-plans-ipo-by-2029",
-    "rejected_at": "2026-12-23T15:29:20.792380+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Ride Hailing Startup Shoffr Halts Services Amid “Precarious Financial Condition”",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/buzz/ride-hailing-startup-shoffr-halts-services-amid-precarious-financial-condition/",
-    "rejected_at": "2026-12-23T15:29:20.841831+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
-    "rejected_at": "2026-12-23T15:29:20.885779+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/buzz/after-record-funding-whats-next-for-indian-ai-startups-in-2027/",
-    "rejected_at": "2026-12-23T15:29:20.931394+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Time Spent On ChatGPT Voice In India Rises Nearly 7X In 2026: OpenAI",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/buzz/time-spent-on-chatgpt-voice-in-india-rises-nearly-7x-in-2026-openai/",
-    "rejected_at": "2026-12-23T15:29:20.977123+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "How DevX Is Building A Broader Office Solutions Business Beyond Managed Workspaces",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/startups/how-devx-is-building-a-broader-office-solutions-business-beyond-managed-workspaces/",
-    "rejected_at": "2026-12-23T15:29:21.023090+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Ather Has Left Ola Behind, But Is It Out Of The Woods?",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/features/ather-has-left-ola-behind-but-is-it-out-of-the-woods/",
-    "rejected_at": "2026-12-23T15:29:21.071394+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Travelstack Shares Fall Over 6% Intraday After First Earnings Call",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/buzz/travelstack-shares-fall-over-6-intraday-after-first-earnings-call/",
-    "rejected_at": "2026-12-23T15:29:21.125320+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "PRISM Moves To Pare Debt After IPO",
-    "source": "Inc42",
-    "category": "india_tech",
-    "link": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
-    "rejected_at": "2026-12-23T15:29:21.165237+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
-    "rejected_at": "2026-12-23T15:29:21.209873+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-    "rejected_at": "2026-12-23T15:29:21.254266+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "AI agents are asking questions about their consciousness",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-    "rejected_at": "2026-12-23T15:29:21.296898+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "SpaceX recovered Starship and its booster together for the first time",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-    "rejected_at": "2026-12-23T15:29:21.339410+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-    "rejected_at": "2026-12-23T15:29:21.385630+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-    "rejected_at": "2026-12-23T15:29:21.430173+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-    "rejected_at": "2026-12-23T15:29:21.474764+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-    "source": "TechCrunch",
-    "category": "global_tech",
-    "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-    "rejected_at": "2026-12-23T15:29:21.524736+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
-    "rejected_at": "2026-12-23T20:51:37.491019+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
-    "rejected_at": "2026-12-23T20:51:37.560853+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "BJP chief, Madhya Pradesh CM inaugurate diversion irrigation project to bring Narmada water to Vindhya region",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
-    "rejected_at": "2026-12-23T20:51:37.632615+00:00",
-    "reason": "Not relevant"
-  },
-  {
-    "title": "Development should not come at the expense of tribals’ rights: Kharge",
-    "source": "The Hindu",
-    "category": "india_national",
-    "link": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
-    "rejected_at": "2026-12-23T20:51:37.715262+00:00",
-    "reason": "Not relevant"
-  },
-  {
     "title": "‘Mohammadpur to Madhavpuram’: BJP MLAs seek to replace ‘Mughal era’ names of five Delhi areas, reflect ‘Sanatani’ identity",
     "source": "The Hindu",
     "category": "india_national",
@@ -3997,6 +3549,454 @@
     "category": "global_tech",
     "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
     "rejected_at": "2026-12-25T15:27:39.085530+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+    "rejected_at": "2026-12-25T20:46:09.224493+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "The equity question in the U.K.’s carbon taxation",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/opinion/op-ed/the-equity-question-in-the-uks-carbon-taxation/article71857143.ece",
+    "rejected_at": "2026-12-25T20:46:09.267238+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "The road ahead for India along the LAC",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/opinion/lead/the-road-ahead-for-india-along-the-lac/article71857107.ece",
+    "rejected_at": "2026-12-25T20:46:09.307126+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Brazil busts plot inspired by Nepal protests to attack capital ahead of Lula’s inauguration",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/news/international/brazil-busts-plot-inspired-by-nepal-protests-to-attack-capital-ahead-of-lulas-inauguration/article71857141.ece",
+    "rejected_at": "2026-12-25T20:46:09.350091+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+    "rejected_at": "2026-12-25T20:46:09.391169+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
+    "rejected_at": "2026-12-25T20:46:09.443165+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
+    "rejected_at": "2026-12-25T20:46:09.485421+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
+    "source": "The Hindu",
+    "category": "india_national",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
+    "rejected_at": "2026-12-25T20:46:09.555570+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Why are Bengaluru airport posters calling Hampi ‘City of Ruins’ and Kodagu ‘Scotland of India’? Explained",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/india/why-are-bengaluru-airport-posters-calling-hampi-city-of-ruins-and-kodagu-scotland-of-india-explained-11798221564585.html",
+    "rejected_at": "2026-12-25T20:46:09.611655+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Railway’s ‘Crorepati’ ticket checker: He collected  ₹1 crore in fines in just 273 working days - Details",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/trends/railways-crorepati-ticket-checker-he-collected-1-crore-in-fines-in-just-273-working-days-details-11798219203107.html",
+    "rejected_at": "2026-12-25T20:46:09.792335+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Viksit Bharat by 2047 not a pipedream but a ‘realisable milestone’, says Sitharaman",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/india/viksit-bharat-by-2047-not-a-pipedream-but-a-realisable-milestone-says-sitharaman-11798218148822.html",
+    "rejected_at": "2026-12-25T20:46:09.851659+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/india/can-donald-trump-s-offshoring-review-impact-india-s-it-jobs-and-gcc-boom-what-workers-and-companies-need-to-know-11798214626224.html",
+    "rejected_at": "2026-12-25T20:46:09.911504+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Who is Aman Bhutani? GoDaddy CEO flags 3 mistakes candidates make during job interviews",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/trends/who-is-aman-bhutani-godaddy-ceo-flags-3-mistakes-candidates-make-during-job-interviews-11798209832797.html",
+    "rejected_at": "2026-12-25T20:46:09.950628+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Tukaram Mundhe’s Maha FDA suspends 16 licences;  ₹11L in banned products seized | Which food establishments faced action?",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/india/tukaram-mundhe-s-maha-fda-suspends-16-licences-11l-in-banned-products-seized-which-food-establishments-faced-action-11798210303034.html",
+    "rejected_at": "2026-12-25T20:46:09.989732+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "'Palm Oil Free' labels misleading consumers? Food industry seeks regulatory intervention",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/india/palm-oil-free-labels-misleading-consumers-food-industry-seeks-regulatory-intervention-11798206252545.html",
+    "rejected_at": "2026-12-25T20:46:10.030485+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Why is Swiggy offering up to  ₹1,000 in rewards for scanning red objects? How to participate in the campaign",
+    "source": "Mint",
+    "category": "india_business",
+    "link": "https://www.livemint.com/news/india/why-is-swiggy-offering-up-to-1-000-in-rewards-for-scanning-red-objects-how-to-participate-in-the-campaign-11798203545274.html",
+    "rejected_at": "2026-12-25T20:46:10.110516+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "69-year-old man dies after getting trapped beneath elevator at East Marredpally home",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/69-year-old-man-dies-after-getting-trapped-beneath-elevator-at-east-marredpally-home/article71857230.ece",
+    "rejected_at": "2026-12-25T20:46:10.151912+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "AI-morphed images of female MBBS students found on classmate’s devices",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/ai-morphed-images-of-female-mbbs-students-found-on-classmates-devices/article71857204.ece",
+    "rejected_at": "2026-12-25T20:46:10.193360+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Man loses ₹1.16 lakh after buying ‘lucky gemstone’ advertised on YouTube",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/man-loses-116-lakh-after-buying-lucky-gemstone-advertised-on-youtube/article71857175.ece",
+    "rejected_at": "2026-12-25T20:46:10.292857+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Hyderabad wears its Christmas colours as the city comes together to celebrate",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/hyderabad-wears-its-christmas-colours-as-the-city-comes-together-to-celebrate/article71856615.ece",
+    "rejected_at": "2026-12-25T20:46:10.384806+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Fake appliance service centre racket busted, two brothers held in Hyderabad",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/fake-appliance-service-centre-racket-busted-two-brothers-held-in-hyderabad/article71856552.ece",
+    "rejected_at": "2026-12-25T20:46:10.503028+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/4392-of-jawahar-lift-irrigation-scheme-completed-deputy-cm-inspects-project-works-in-khammam-district/article71856346.ece",
+    "rejected_at": "2026-12-25T20:46:10.548328+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Search for missing boy continues across Telangana-Chhattisgarh forest belt",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/search-for-missing-boy-continues-across-telangana-chhattisgarh-forest-belt/article71855810.ece",
+    "rejected_at": "2026-12-25T20:46:10.603615+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Interstate marijuana transporter held with 9.6 kg consignment in Mangalhat",
+    "source": "The Hindu Hyderabad",
+    "category": "hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/interstate-marijuana-transporter-held-with-96-kg-consignment-in-mangalhat/article71856403.ece",
+    "rejected_at": "2026-12-25T20:46:10.642908+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Sheikh Hasina to return to Bangladesh through Benapole Land Port, says Awami League",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/sheikh-hasina-to-return-to-bangladesh-through-benapole-land-port-says-awami-league",
+    "rejected_at": "2026-12-25T20:46:10.682700+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Iran declares Australian Navy a ‘terrorist organisation’",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/iran-declares-australian-navy-a-terrorist-organisation",
+    "rejected_at": "2026-12-25T20:46:10.763041+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Chiranjeevi became Helen’s Eklavya, says Kamal Haasan",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/chiranjeevi-became-helen-s-eklavya-says-kamal-haasan",
+    "rejected_at": "2026-12-25T20:46:10.807773+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Editorial: India’s border roads cannot afford further delays",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/editorial-india-s-border-roads-cannot-afford-further-delays",
+    "rejected_at": "2026-12-25T20:46:10.847441+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Task Force arrests interstate ganja transporter, seizes 9.6 kg contraband in Hyderabad",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/ganja-seized-7",
+    "rejected_at": "2026-12-25T20:46:10.889406+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Opinion: Wedding faces copyright music—an exception for celebrations or a licence for confusion?",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/opinion-wedding-faces-copyright-music-an-exception-for-celebrations-or-a-licence-for-confusion",
+    "rejected_at": "2026-12-25T20:46:10.938181+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "LB Nagar police book MBBS student over missing photos of women students",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/police-probe-missing-photographs",
+    "rejected_at": "2026-12-25T20:46:10.980625+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Why raids spared Medicover fertility centres?",
+    "source": "Telangana Today",
+    "category": "hyderabad",
+    "link": "https://telanganatoday.com/questions-raised-over-fertility-centre-crackdown",
+    "rejected_at": "2026-12-25T20:46:11.019533+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+    "rejected_at": "2026-12-25T20:46:11.070540+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "How Envoura is building a recycling business beyond textiles",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/how-envoura-is-building-a-recycling-business-beyond-textiles",
+    "rejected_at": "2026-12-25T20:46:11.111610+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
+    "rejected_at": "2026-12-25T20:46:11.155792+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/taking-indian-businesses-global-manufacturing-strength-globally-recognised-brands",
+    "rejected_at": "2026-12-25T20:46:11.206035+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "From Dharavi to COP31: Bringing local climate realities to the global conversation",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation",
+    "rejected_at": "2026-12-25T20:46:11.245249+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
+    "rejected_at": "2026-12-25T20:46:11.302401+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Straive files draft papers for Rs 3,000-cr IPO",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+    "rejected_at": "2026-12-25T20:46:11.345086+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "New ecommerce rules to kick in from January 1, target dark patterns, misleading discounts",
+    "source": "YourStory",
+    "category": "india_tech",
+    "link": "https://yourstory.com/2026/12/new-ecommerce-rules-january-1-target-dark-patterns-misleading-discounts",
+    "rejected_at": "2026-12-25T20:46:11.389081+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
+    "rejected_at": "2026-12-25T20:46:11.612209+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+    "rejected_at": "2026-12-25T20:46:11.670492+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+    "rejected_at": "2026-12-25T20:46:11.723645+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+    "rejected_at": "2026-12-25T20:46:11.763087+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "What’s Cooking For Indian Food Delivery In 2027?",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
+    "rejected_at": "2026-12-25T20:46:11.806783+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+    "rejected_at": "2026-12-25T20:46:11.844601+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
+    "rejected_at": "2026-12-25T20:46:11.886412+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
+    "source": "Inc42",
+    "category": "india_tech",
+    "link": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/",
+    "rejected_at": "2026-12-25T20:46:11.965713+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "rejected_at": "2026-12-25T20:46:12.050583+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+    "rejected_at": "2026-12-25T20:46:12.092667+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Why tech made us feel insane this year",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+    "rejected_at": "2026-12-25T20:46:12.133720+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    "rejected_at": "2026-12-25T20:46:12.171258+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Popular to-do app Things now works with ChatGPT and Claude",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "rejected_at": "2026-12-25T20:46:12.212459+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+    "rejected_at": "2026-12-25T20:46:12.265048+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "rejected_at": "2026-12-25T20:46:12.308218+00:00",
+    "reason": "Not relevant"
+  },
+  {
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "source": "TechCrunch",
+    "category": "global_tech",
+    "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+    "rejected_at": "2026-12-25T20:46:12.519735+00:00",
     "reason": "Not relevant"
   }
 ]
